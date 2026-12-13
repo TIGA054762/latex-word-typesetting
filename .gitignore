@@ -1,0 +1,13 @@
+# Keep job data outside the checkout.
+*
+!/.gitignore
+!/README.md
+!/SKILL.md
+!/requirements.txt
+!/agents/
+!/agents/openai.yaml
+!/references/
+!/references/*.md
+!/references/sample.json
+!/scripts/
+!/scripts/*.py

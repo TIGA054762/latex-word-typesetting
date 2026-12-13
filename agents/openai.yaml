@@ -1,0 +1,6 @@
+interface:
+  display_name: "LaTeX 学术级 Word 排版"
+  short_description: "整篇实验报告以 XeLaTeX 参照排版，目录、标题和单个公式按需局部修改"
+  default_prompt: "请用 $latex-word-typesetting 按给定材料完成可编辑 Word 实验报告，并检查公式和分页。"
+policy:
+  allow_implicit_invocation: true

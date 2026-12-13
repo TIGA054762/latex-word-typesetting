@@ -1,0 +1,37 @@
+{
+  "blocks": [
+    {
+      "role": "title",
+      "text": "数值方法试排"
+    },
+    {
+      "role": "h1",
+      "text": "一、误差分析"
+    },
+    {
+      "text": "取步长 $h>0$。当 $f(x)=x^2$ 时，向前差分为",
+      "keep": true
+    },
+    {
+      "role": "display",
+      "text": "\\frac{f(x+h)-f(x)}{h}=2x+h"
+    },
+    {
+      "role": "tbl",
+      "rows": [
+        [
+          "量",
+          "表达式"
+        ],
+        [
+          "误差",
+          "h"
+        ]
+      ]
+    },
+    {
+      "role": "code",
+      "text": "f = @(x) x.^2;"
+    }
+  ]
+}
